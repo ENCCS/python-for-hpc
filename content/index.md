@@ -23,6 +23,7 @@ Intro
 intohpc.md
 mpi4py.md
 episode.md
+accel-cython
 pythran.md
 ```
 
