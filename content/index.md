@@ -13,7 +13,7 @@ Intro
 :delim: ;
 :widths: auto
 
-20 min ; {doc}`filename`
+60 min ; {doc}`pythran`
 ```
 
 ```{toctree}
@@ -23,6 +23,7 @@ Intro
 intohpc.md
 mpi4py.md
 episode.md
+pythran.md
 ```
 
 ```{toctree}
