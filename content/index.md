@@ -13,15 +13,18 @@ Intro
 :delim: ;
 :widths: auto
 
-20 min ; {doc}`filename`
+60 min ; {doc}`pythran`
 ```
 
 ```{toctree}
 :caption: The lesson
 :maxdepth: 1
 
+intohpc.md
+mpi4py.md
 episode.md
 accel-cython
+pythran.md
 ```
 
 ```{toctree}

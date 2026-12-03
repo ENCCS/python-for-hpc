@@ -27,6 +27,12 @@ notebook = [
     "cython>=3.2.0",
     "numpy>=2.3.4",
     "pandas>=2.3.3",
+  "pytest>=8.4",
+]
+# All dependencies used within Jupyter Notebooks
+notebook = [
+  "numpy>=2.1",
+  "pythran>=0.18.1",
 ]
 
 
